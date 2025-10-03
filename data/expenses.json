@@ -33,5 +33,12 @@
     "description": "Random Expense 1758879600579",
     "payer": "Bob",
     "amount": 29.22
+  },
+  {
+    "id": "1759478931097",
+    "date": "2025-10-03T08:08:51.059Z",
+    "description": "Random Expense 1759478931059",
+    "payer": "Alice",
+    "amount": 15.98
   }
 ]
