@@ -15,8 +15,7 @@ router.get('/', async (req, res) => {
 router.post('/', async (req, res) => {
   try {
     const newExpense = {
-      id: Date.now().toString(),
-      date: req.body.date,
+      date: new Date(req.body.date),
       description: req.body.description,
       payer: req.body.payer,
       amount: parseFloat(req.body.amount),
